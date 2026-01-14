@@ -137,4 +137,6 @@ cargo install worktrunk && wt config shell install
 
 > ### 📚 Full documentation at [worktrunk.dev](https://worktrunk.dev) 📚
 
-[![Star History Chart](https://api.star-history.com/svg?repos=max-sixty/worktrunk&type=Date)](https://star-history.com/#max-sixty/worktrunk&Date)
+<a href="https://star-history.com/#max-sixty/worktrunk&Date">
+  <img src="https://api.star-history.com/svg?repos=max-sixty/worktrunk&type=Date" width="600" alt="Star History Chart">
+</a>
